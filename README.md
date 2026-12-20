@@ -7,9 +7,10 @@
 <img alt="About $0.18 a run" src="https://img.shields.io/badge/Per_run-~%240.18-ffd21f?style=for-the-badge&labelColor=0a0f1f">
 </p>
 
-# This AI turned $0.16 of TikTok data into 4 video scripts
+# This AI replaces your $100K/Year Marketing team
 
-20 viral videos. 60 real comments. About 4 minutes.
+What used to take 100+ hours & a full team…<br>
+Now takes 10 seconds.
 
 ![Outlier running, sped up](docs/demo.gif)
 
@@ -70,7 +71,7 @@ You need Python 3.9 or newer, [Claude Code](https://claude.com/claude-code), and
 1️⃣ **Get the code**
 
 ```bash
-gh repo clone MelloHere09/outlier
+git clone https://github.com/MelloHere09/outlier.git
 cd outlier
 ```
 
