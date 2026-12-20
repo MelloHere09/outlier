@@ -109,7 +109,9 @@ Each run has a hard spending cap and is refused if you don't have enough credit.
 outlier/
 ┣ server.py              the local web app
 ┣ pipeline.py            the five steps
-┣ web/index.html         the whole interface
+┣ web/app.js             the interface, in plain JavaScript
+┣ web/style.css          the look
+┣ web/index.html         the page itself
 ┣ Start Outlier.command  double-click launcher for Mac
 ┗ docs/                  pictures for this page
 ```

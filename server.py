@@ -9,7 +9,8 @@ import pipeline as p
 
 PORT = 4173
 WEB = Path(__file__).resolve().parent / "web"
-TYPES = {".html": "text/html; charset=utf-8", ".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml"}
+TYPES = {".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
+         ".js": "text/javascript; charset=utf-8", ".woff2": "font/woff2", ".jpg": "image/jpeg", ".svg": "image/svg+xml"}
 ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
 LIVE = {}                      # run id -> list of events, kept in memory while the app is open
 LOCK = threading.Condition()
@@ -117,6 +118,8 @@ class App(BaseHTTPRequestHandler):
         try:
             if path == "/":
                 return self.file(WEB / "index.html", WEB)
+            if path in ("/style.css", "/app.js"):
+                return self.file(WEB / path[1:], WEB)
             if parts[0] == "fonts" and len(parts) == 2:
                 return self.file(WEB / "fonts" / parts[1], WEB)
             if path == "/api/budget":
